@@ -17,6 +17,7 @@
   <body>
     <div class="wrap" id="top">
       <nav class="mini-nav" aria-label="Sections">
+        <a href="#research">Research</a>
         <a href="#papers">Publications</a>
         <a href="#software">Software</a>
         <a href="#news">News</a>
@@ -55,6 +56,110 @@
         </aside>
       </header>
 
+      <!-- Research Agenda / Map -->
+      <section id="research">
+        <h2>Research Agenda</h2>
+        <p class="research-lead">
+          Experimental chemistry runs on a closed loop between <strong>observing molecules</strong> through physical spectra (NMR, IR/Raman, MS) and <strong>transforming molecules</strong> through reactions and catalysis. My work connects these two halves through stereochemical graph geometry and training-free in-context inference: spectroscopic readouts identify synthesized products and feed back as experimental evidence to guide the next reaction.
+        </p>
+
+        <figure class="research-map" aria-label="Research agenda connecting spectroscopy and chemical reactions">
+          <svg viewBox="0 0 880 412" xmlns="http://www.w3.org/2000/svg" role="img">
+            <defs>
+              <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2c2a26"/>
+              </marker>
+              <marker id="arr-burgundy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7c2128"/>
+              </marker>
+            </defs>
+
+            <!-- Root node -->
+            <rect x="190" y="10" width="500" height="58" fill="#fffff8" stroke="#111111" stroke-width="1.2"/>
+            <text x="440" y="34" text-anchor="middle" font-family="'Marcellus SC', 'Lora', serif" font-size="15.5" letter-spacing="0.4" fill="#111111">Closed-Loop AI for Experimental Chemistry</text>
+            <text x="440" y="54" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-size="12.2" fill="#5c5950">Bridging physical observation (spectra) and chemical transformation (reactions)</text>
+
+            <!-- Binary tree branches -->
+            <line x1="440" y1="68" x2="440" y2="92" stroke="#2c2a26" stroke-width="1.1"/>
+            <line x1="205" y1="92" x2="675" y2="92" stroke="#2c2a26" stroke-width="1.1"/>
+            <line x1="205" y1="92" x2="205" y2="115" stroke="#2c2a26" stroke-width="1.1" marker-end="url(#arr-ink)"/>
+            <line x1="675" y1="92" x2="675" y2="115" stroke="#2c2a26" stroke-width="1.1" marker-end="url(#arr-ink)"/>
+            <text x="322" y="85" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-size="11.5" fill="#5c5950">Inverse problem &middot; Signal &rarr; Structure</text>
+            <text x="558" y="85" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-size="11.5" fill="#5c5950">Forward problem &middot; Structure &rarr; Outcome</text>
+
+            <!-- Left Pillar: Spectroscopy -->
+            <rect x="12" y="118" width="386" height="198" fill="#fcfbf3" stroke="#c8c3b5" stroke-width="1"/>
+            <line x1="12" y1="118" x2="398" y2="118" stroke="#111111" stroke-width="1.6"/>
+            <text x="28" y="143" font-family="'Marcellus SC', 'Lora', serif" font-size="14.2" letter-spacing="0.3" fill="#111111">I. Spectroscopy &mdash; Observing Molecules</text>
+            <text x="28" y="161" font-family="'Lora', Georgia, serif" font-style="italic" font-size="11.8" fill="#5c5950">Elucidating structure &amp; properties from raw experimental signals</text>
+            <line x1="28" y1="171" x2="382" y2="171" stroke="#e4e0d4" stroke-width="0.9"/>
+
+            <text x="28" y="193" font-family="'Lora', Georgia, serif" font-weight="600" font-size="12.2" fill="#24221e">1. Data &amp; Benchmarks</text>
+            <text x="40" y="210" font-family="'Lora', Georgia, serif" font-size="12" fill="#4a4840">
+              <a href="#paper-spectrumworld" class="svg-link">SpectrumWorld</a> &middot;
+              <a href="#paper-nmrgym" class="svg-link">NMRGym</a> &middot;
+              <a href="#paper-qcbench" class="svg-link">QCBench</a>
+            </text>
+
+            <text x="28" y="237" font-family="'Lora', Georgia, serif" font-weight="600" font-size="12.2" fill="#24221e">2. Single- &amp; Cross-Modal Translation</text>
+            <text x="40" y="254" font-family="'Lora', Georgia, serif" font-size="12" fill="#4a4840">
+              <a href="#paper-nmrtrans" class="svg-link">NMRTrans</a> (NMR) &middot;
+              <a href="#paper-vibratrans" class="svg-link">VibraTrans</a> (IR&harr;Raman) &middot;
+              <a href="#paper-ultrams" class="svg-link">UltraMS</a> (MS)
+            </text>
+
+            <text x="28" y="281" font-family="'Lora', Georgia, serif" font-weight="600" font-size="12.2" fill="#24221e">3. Unified Multimodal Foundation</text>
+            <text x="40" y="298" font-family="'Lora', Georgia, serif" font-size="12" fill="#4a4840">
+              <a href="#paper-specmol" class="svg-link">SpecMol</a> (NMR / IR / MS + SMILES + 3D conformations)
+            </text>
+
+            <!-- Center Bidirectional Feedback Loop -->
+            <text x="440" y="182" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-size="11.2" fill="#7c2128">readouts</text>
+            <line x1="404" y1="191" x2="473" y2="191" stroke="#7c2128" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arr-burgundy)"/>
+            <text x="440" y="205" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-size="10.5" fill="#6b685f">(yield, ee)</text>
+
+            <text x="440" y="236" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-size="11.2" fill="#7c2128">products</text>
+            <line x1="476" y1="245" x2="407" y2="245" stroke="#7c2128" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arr-burgundy)"/>
+            <text x="440" y="259" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-size="10.5" fill="#6b685f">(verify)</text>
+
+            <!-- Right Pillar: Reactions & Catalysis -->
+            <rect x="482" y="118" width="386" height="198" fill="#fcfbf3" stroke="#c8c3b5" stroke-width="1"/>
+            <line x1="482" y1="118" x2="868" y2="118" stroke="#111111" stroke-width="1.6"/>
+            <text x="498" y="143" font-family="'Marcellus SC', 'Lora', serif" font-size="14.2" letter-spacing="0.3" fill="#111111">II. Reactions &mdash; Transforming Molecules</text>
+            <text x="498" y="161" font-family="'Lora', Georgia, serif" font-style="italic" font-size="11.8" fill="#5c5950">Predicting reactivity, stereoselectivity &amp; catalyst adaptation</text>
+            <line x1="498" y1="171" x2="852" y2="171" stroke="#e4e0d4" stroke-width="0.9"/>
+
+            <text x="498" y="193" font-family="'Lora', Georgia, serif" font-weight="600" font-size="12.2" fill="#24221e">1. Training-Free Reaction Prediction</text>
+            <text x="510" y="210" font-family="'Lora', Georgia, serif" font-size="12" fill="#4a4840">
+              <a href="#paper-rxnpfn" class="svg-link">RxnPFN</a> (enantioselectivity, yield, few-shot adaptation)
+            </text>
+
+            <text x="498" y="237" font-family="'Lora', Georgia, serif" font-weight="600" font-size="12.2" fill="#24221e">2. Stereochemical &amp; Graph Geometry</text>
+            <text x="510" y="254" font-family="'Lora', Georgia, serif" font-size="12" fill="#4a4840">
+              <a href="#paper-gsfchi" class="svg-link">GSF-&chi;</a> (chiral fields) &middot;
+              <a href="#paper-awrope" class="svg-link">AW-RoPE</a> &middot;
+              <a href="#paper-pebench" class="svg-link">PE Benchmark</a>
+            </text>
+
+            <text x="498" y="281" font-family="'Lora', Georgia, serif" font-weight="600" font-size="12.2" fill="#24221e">3. Scientific Agents &amp; Inference</text>
+            <text x="510" y="298" font-family="'Lora', Georgia, serif" font-size="12" fill="#4a4840">
+              <a href="#software" class="svg-link">ChemClaw</a> (chem skills) &middot;
+              <a href="#paper-matverse" class="svg-link">MatVerse</a> &middot;
+              <a href="#paper-racer" class="svg-link">RACER</a>
+            </text>
+
+            <!-- Connectors to shared backbone -->
+            <line x1="205" y1="316" x2="205" y2="344" stroke="#9d998c" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="675" y1="316" x2="675" y2="344" stroke="#9d998c" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <!-- Shared Mathematical Backbone -->
+            <rect x="12" y="344" width="856" height="56" fill="#fffff8" stroke="#c8c3b5" stroke-width="1" stroke-dasharray="5 3"/>
+            <text x="440" y="366" text-anchor="middle" font-family="'Marcellus SC', 'Lora', serif" font-size="13.2" letter-spacing="0.4" fill="#7c2128">Unifying Principle: Stereochemical Geometry &amp; In-Context Evidence</text>
+            <text x="440" y="386" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-size="11.9" fill="#4a4840">3D molecular topology &amp; chirality govern both experimental spectra and asymmetric catalysis &mdash; measured spectra close the loop as context for new reactions.</text>
+          </svg>
+        </figure>
+      </section>
+
       <!-- Representative Papers -->
       <section id="papers">
         <h2>Representative Papers <span class="sec-note">(<sup>&dagger;</sup>Equal contribution)</span></h2>
@@ -70,7 +175,7 @@
         </div>
 
         <!-- RxnPFN (no links per request) -->
-        <article class="pub-entry paper-row" data-cats="chem">
+        <article id="paper-rxnpfn" class="pub-entry paper-row" data-cats="chem">
           <div class="pub-fig">
             <img src="images/rxnpfn.png" alt="RxnPFN" loading="lazy" decoding="async">
           </div>
@@ -83,7 +188,7 @@
         </article>
 
         <!-- VibraTrans -->
-        <article class="pub-entry paper-row" data-cats="spec df chem">
+        <article id="paper-vibratrans" class="pub-entry paper-row" data-cats="spec df chem">
           <div class="pub-fig">
             <img src="images/vibratrans.png" alt="VibraTrans" loading="lazy" decoding="async">
           </div>
@@ -99,7 +204,7 @@
         </article>
 
         <!-- UltraMS -->
-        <article class="pub-entry paper-row" data-cats="spec chem">
+        <article id="paper-ultrams" class="pub-entry paper-row" data-cats="spec chem">
           <div class="pub-fig">
             <img src="images/ultrams.jpg" alt="UltraMS" loading="lazy" decoding="async">
           </div>
@@ -115,7 +220,7 @@
         </article>
 
         <!-- SpecMol -->
-        <article class="pub-entry paper-row" data-cats="spec chem">
+        <article id="paper-specmol" class="pub-entry paper-row" data-cats="spec chem">
           <div class="pub-fig">
             <img src="images/specmol.svg" alt="SpecMol" loading="lazy" decoding="async">
           </div>
@@ -131,7 +236,7 @@
         </article>
 
         <!-- GSF-chi -->
-        <article class="pub-entry paper-row" data-cats="gt chem">
+        <article id="paper-gsfchi" class="pub-entry paper-row" data-cats="gt chem">
           <div class="pub-fig">
             <img src="images/gsf_chi.png" alt="GSF-chi" loading="lazy" decoding="async">
           </div>
@@ -150,7 +255,7 @@
         </article>
 
         <!-- AW-RoPE -->
-        <article class="pub-entry paper-row" data-cats="gt">
+        <article id="paper-awrope" class="pub-entry paper-row" data-cats="gt">
           <div class="pub-fig">
             <img src="images/aw_rope.jpg" alt="AW-RoPE" loading="lazy" decoding="async">
           </div>
@@ -169,7 +274,7 @@
         </article>
 
         <!-- NMRTrans -->
-        <article class="pub-entry paper-row" data-cats="spec chem">
+        <article id="paper-nmrtrans" class="pub-entry paper-row" data-cats="spec chem">
           <div class="pub-fig">
             <img src="images/nmrtrans.jpg" alt="NMRTrans" loading="lazy" decoding="async">
           </div>
@@ -207,7 +312,7 @@
         </article>
 
         <!-- MatVerse -->
-        <article class="pub-entry paper-row" data-cats="vlm chem">
+        <article id="paper-matverse" class="pub-entry paper-row" data-cats="vlm chem">
           <div class="pub-fig">
             <img src="images/matverse.png" alt="MatVerse" loading="lazy" decoding="async">
           </div>
@@ -220,7 +325,7 @@
         </article>
 
         <!-- RACER -->
-        <article class="pub-entry paper-row" data-cats="df">
+        <article id="paper-racer" class="pub-entry paper-row" data-cats="df">
           <div class="pub-fig">
             <img src="images/racer.jpg" alt="RACER" loading="lazy" decoding="async">
           </div>
@@ -239,7 +344,7 @@
         </article>
 
         <!-- PE Benchmark -->
-        <article class="pub-entry paper-row" data-cats="gt ds">
+        <article id="paper-pebench" class="pub-entry paper-row" data-cats="gt ds">
           <div class="pub-fig">
             <img src="images/benchmark_pe.png" alt="Benchmarking Positional Encodings" loading="lazy" decoding="async">
           </div>
@@ -258,7 +363,7 @@
         </article>
 
         <!-- NMRGym -->
-        <article class="pub-entry paper-row" data-cats="spec ds chem">
+        <article id="paper-nmrgym" class="pub-entry paper-row" data-cats="spec ds chem">
           <div class="pub-fig">
             <img src="images/nmrgym.jpg" alt="NMRGym" loading="lazy" decoding="async">
           </div>
@@ -277,7 +382,7 @@
         </article>
 
         <!-- SpectrumWorld -->
-        <article class="pub-entry paper-row" data-cats="spec ds chem">
+        <article id="paper-spectrumworld" class="pub-entry paper-row" data-cats="spec ds chem">
           <div class="pub-fig">
             <img src="images/spectrumworld.jpg" alt="SpectrumWorld" loading="lazy" decoding="async">
           </div>
@@ -296,7 +401,7 @@
         </article>
 
         <!-- QCBench -->
-        <article class="pub-entry paper-row" data-cats="ds chem">
+        <article id="paper-qcbench" class="pub-entry paper-row" data-cats="ds chem">
           <div class="pub-fig">
             <img src="images/qcbench.jpg" alt="QCBench" loading="lazy" decoding="async">
           </div>
@@ -453,15 +558,23 @@
       (function () {
         var tabs = document.querySelectorAll('#pubtabs button');
         var rows = document.querySelectorAll('.paper-row');
+        function setCat(cat) {
+          tabs.forEach(function (b) {
+            b.classList.toggle('on', b.getAttribute('data-cat') === cat);
+          });
+          rows.forEach(function (row) {
+            var cats = (row.getAttribute('data-cats') || '').split(/\s+/);
+            row.style.display = (cat === 'all' || cats.indexOf(cat) !== -1) ? '' : 'none';
+          });
+        }
         tabs.forEach(function (btn) {
           btn.addEventListener('click', function () {
-            tabs.forEach(function (b) { b.classList.remove('on'); });
-            btn.classList.add('on');
-            var cat = btn.getAttribute('data-cat');
-            rows.forEach(function (row) {
-              var cats = (row.getAttribute('data-cats') || '').split(/\s+/);
-              row.style.display = (cat === 'all' || cats.indexOf(cat) !== -1) ? '' : 'none';
-            });
+            setCat(btn.getAttribute('data-cat'));
+          });
+        });
+        document.querySelectorAll('.svg-link').forEach(function (a) {
+          a.addEventListener('click', function () {
+            setCat('all');
           });
         });
       })();

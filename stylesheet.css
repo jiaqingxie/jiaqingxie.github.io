@@ -173,6 +173,38 @@ h2 {
   margin-left: 10px;
 }
 
+/* Research Agenda & SVG schematic */
+.research-lead {
+  margin: 0 0 18px;
+  font-size: 15.2px;
+  line-height: 1.66;
+  color: #35332d;
+}
+
+.research-map {
+  margin: 0;
+  padding: 6px 0 4px;
+}
+
+.research-map svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.svg-link {
+  fill: #111111;
+  text-decoration: underline;
+  text-decoration-color: #b8b3a6;
+  text-underline-offset: 2px;
+  transition: fill 0.15s ease;
+}
+
+.svg-link:hover {
+  fill: #7c2128;
+  text-decoration-color: #7c2128;
+}
+
 /* Small-caps publication filter */
 .pub-filter {
   margin: 0 0 20px;
