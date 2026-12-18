@@ -152,6 +152,10 @@ h2 {
   color: var(--text-muted);
 }
 
+.accept {
+  color: var(--text-muted);
+}
+
 .paper-authors {
   text-wrap: balance;
 }
